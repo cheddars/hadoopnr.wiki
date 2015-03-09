@@ -1,7 +1,8 @@
 Welcome to the hadoopnr wiki!
 
 ch #01.
- (https://raw.githubusercontent.com/cheddars/hadoopnr/master/images/ch01/001_aws.png)
+
+![AWS](https://raw.githubusercontent.com/cheddars/hadoopnr/master/images/ch01/001_aws.png)
 
 ch #02.
 
